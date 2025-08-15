@@ -1,0 +1,31 @@
+# Core
+python-dotenv
+chainlit
+pydantic
+
+# LangChain & integrations
+langchain
+langchain-community
+langchain-openai
+langchain-google-genai
+langchain-huggingface
+faiss-cpu
+
+# Embeddings
+sentence-transformers
+
+# Document parsing
+unstructured
+python-docx
+python-pptx
+pypdf
+PyMuPDF
+pillow
+
+# OCR
+paddleocr
+paddlepaddle
+
+# Utils
+qrcode
+numpy
